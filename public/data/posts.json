@@ -1849,7 +1849,7 @@
     }
   ],
   "source_scores": {
-    "asOf": "2026-11-20",
+    "asOf": "2026-11-27",
     "schemaVersion": 1,
     "methodology": "next-trading-day-market-relative-independent-episodes",
     "episodeGapDays": 7,
@@ -1865,8 +1865,8 @@
       }
     ],
     "coverage": {
-      "historyStart": "2024-09-24",
-      "historyEnd": "2026-11-20",
+      "historyStart": "2024-09-19",
+      "historyEnd": "2026-11-27",
       "eligibleMentions": 6539,
       "independentEpisodes": 5291,
       "repeatedMentionsExcluded": 1248
@@ -1882,25 +1882,9 @@
             "rate": 46.6
           },
           "252": {
-            "hits": 48,
-            "total": 83,
-            "rate": 57.8
-          }
-        }
-      },
-      {
-        "person": "에테르",
-        "opinions": 646,
-        "w": {
-          "63": {
-            "hits": 335,
-            "total": 625,
-            "rate": 53.6
-          },
-          "252": {
-            "hits": 197,
-            "total": 344,
-            "rate": 57.3
+            "hits": 49,
+            "total": 84,
+            "rate": 58.3
           }
         }
       },
@@ -1914,9 +1898,25 @@
             "rate": 56.3
           },
           "252": {
-            "hits": 132,
-            "total": 231,
-            "rate": 57.1
+            "hits": 134,
+            "total": 233,
+            "rate": 57.5
+          }
+        }
+      },
+      {
+        "person": "에테르",
+        "opinions": 646,
+        "w": {
+          "63": {
+            "hits": 335,
+            "total": 625,
+            "rate": 53.6
+          },
+          "252": {
+            "hits": 201,
+            "total": 350,
+            "rate": 57.4
           }
         }
       },
@@ -1931,8 +1931,8 @@
           },
           "252": {
             "hits": 43,
-            "total": 82,
-            "rate": 52.4
+            "total": 83,
+            "rate": 51.8
           }
         }
       },
@@ -1962,25 +1962,9 @@
             "rate": 51.2
           },
           "252": {
-            "hits": 115,
-            "total": 245,
-            "rate": 46.9
-          }
-        }
-      },
-      {
-        "person": "IT는 SK",
-        "opinions": 414,
-        "w": {
-          "63": {
-            "hits": 197,
-            "total": 414,
-            "rate": 47.6
-          },
-          "252": {
-            "hits": 96,
-            "total": 237,
-            "rate": 40.5
+            "hits": 124,
+            "total": 263,
+            "rate": 47.1
           }
         }
       },
@@ -2001,6 +1985,22 @@
         }
       },
       {
+        "person": "IT는 SK",
+        "opinions": 414,
+        "w": {
+          "63": {
+            "hits": 197,
+            "total": 414,
+            "rate": 47.6
+          },
+          "252": {
+            "hits": 96,
+            "total": 243,
+            "rate": 39.5
+          }
+        }
+      },
+      {
         "person": "펭미업",
         "opinions": 367,
         "w": {
@@ -2010,9 +2010,9 @@
             "rate": 42.6
           },
           "252": {
-            "hits": 72,
-            "total": 192,
-            "rate": 37.5
+            "hits": 76,
+            "total": 204,
+            "rate": 37.3
           }
         }
       },
@@ -2042,9 +2042,9 @@
             "rate": 41.2
           },
           "252": {
-            "hits": 152,
-            "total": 470,
-            "rate": 32.3
+            "hits": 155,
+            "total": 475,
+            "rate": 32.6
           }
         }
       },
@@ -2058,9 +2058,9 @@
             "rate": 50.4
           },
           "252": {
-            "hits": 50,
-            "total": 158,
-            "rate": 31.6
+            "hits": 52,
+            "total": 161,
+            "rate": 32.3
           }
         }
       },
@@ -2074,9 +2074,9 @@
             "rate": 38
           },
           "252": {
-            "hits": 33,
-            "total": 125,
-            "rate": 26.4
+            "hits": 35,
+            "total": 128,
+            "rate": 27.3
           }
         }
       },
@@ -2106,9 +2106,9 @@
             "rate": 39.6
           },
           "252": {
-            "hits": 44,
-            "total": 170,
-            "rate": 25.9
+            "hits": 45,
+            "total": 175,
+            "rate": 25.7
           }
         }
       },
@@ -2208,7 +2208,12 @@
           }
         }
       }
-    ]
+    ],
+    "refresh": {
+      "generatedAt": "2026-11-28T23:28:36.458Z",
+      "stocks": 1051,
+      "failures": []
+    }
   },
   "mention_history": {
     "2026-10-15": {
