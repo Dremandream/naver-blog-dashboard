@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "daily_briefs": [
     {
       "headline": "반도체 강세론 압도적이나, SK하이닉스 20일 -10.7%·AI 토큰 수익성 논쟁이 강세 확신을 흔든다",
@@ -1817,8 +1817,8 @@
     }
   },
   "verdicts": {
-    "date": "2026-11-28",
-    "generatedAt": "2026-11-28T04:21:29.370Z",
+    "date": "2026-11-29",
+    "generatedAt": "2026-11-29T03:21:07.260Z",
     "items": [],
     "critic": {
       "pass": true,
@@ -1827,6 +1827,10 @@
     }
   },
   "verdict_history": [
+    {
+      "date": "2026-11-29",
+      "buy_pct": 0
+    },
     {
       "date": "2026-11-28",
       "buy_pct": 0
@@ -1841,10 +1845,6 @@
     },
     {
       "date": "2026-11-25",
-      "buy_pct": 0
-    },
-    {
-      "date": "2026-11-24",
       "buy_pct": 0
     }
   ],
@@ -1865,74 +1865,74 @@
       }
     ],
     "coverage": {
-      "historyStart": "2024-09-19",
+      "historyStart": "2024-09-29",
       "historyEnd": "2026-11-27",
-      "eligibleMentions": 6539,
-      "independentEpisodes": 5291,
-      "repeatedMentionsExcluded": 1248
+      "eligibleMentions": 6489,
+      "independentEpisodes": 5264,
+      "repeatedMentionsExcluded": 1225
     },
     "sources": [
       {
         "person": "ITK 미주투",
-        "opinions": 185,
+        "opinions": 183,
         "w": {
           "63": {
             "hits": 75,
-            "total": 161,
-            "rate": 46.6
+            "total": 160,
+            "rate": 46.9
           },
           "252": {
             "hits": 49,
-            "total": 84,
-            "rate": 58.3
-          }
-        }
-      },
-      {
-        "person": "피카츄 아저씨",
-        "opinions": 378,
-        "w": {
-          "63": {
-            "hits": 210,
-            "total": 373,
-            "rate": 56.3
-          },
-          "252": {
-            "hits": 134,
-            "total": 233,
-            "rate": 57.5
+            "total": 83,
+            "rate": 59
           }
         }
       },
       {
         "person": "에테르",
-        "opinions": 646,
+        "opinions": 640,
         "w": {
           "63": {
-            "hits": 335,
-            "total": 625,
+            "hits": 332,
+            "total": 619,
             "rate": 53.6
           },
           "252": {
-            "hits": 201,
-            "total": 350,
-            "rate": 57.4
+            "hits": 198,
+            "total": 344,
+            "rate": 57.6
+          }
+        }
+      },
+      {
+        "person": "피카츄 아저씨",
+        "opinions": 373,
+        "w": {
+          "63": {
+            "hits": 207,
+            "total": 368,
+            "rate": 56.3
+          },
+          "252": {
+            "hits": 127,
+            "total": 228,
+            "rate": 55.7
           }
         }
       },
       {
         "person": "레드버드",
-        "opinions": 116,
+        "opinions": 110,
         "w": {
           "63": {
-            "hits": 66,
-            "total": 114,
-            "rate": 57.9
+            "hits": 62,
+            "total": 108,
+            "rate": 57.4
           },
           "252": {
-            "hits": 43,
-            "total": 83,
-            "rate": 51.8
+            "hits": 40,
+            "total": 77,
+            "rate": 51.9
           }
         }
       },
@@ -1954,16 +1954,16 @@
       },
       {
         "person": "너는 무한하지 않느냐",
-        "opinions": 474,
+        "opinions": 472,
         "w": {
           "63": {
-            "hits": 240,
-            "total": 469,
-            "rate": 51.2
+            "hits": 238,
+            "total": 467,
+            "rate": 51
           },
           "252": {
-            "hits": 124,
-            "total": 263,
+            "hits": 123,
+            "total": 261,
             "rate": 47.1
           }
         }
@@ -1986,17 +1986,17 @@
       },
       {
         "person": "IT는 SK",
-        "opinions": 414,
+        "opinions": 413,
         "w": {
           "63": {
-            "hits": 197,
-            "total": 414,
-            "rate": 47.6
+            "hits": 196,
+            "total": 413,
+            "rate": 47.5
           },
           "252": {
-            "hits": 96,
-            "total": 243,
-            "rate": 39.5
+            "hits": 95,
+            "total": 242,
+            "rate": 39.3
           }
         }
       },
@@ -2034,17 +2034,17 @@
       },
       {
         "person": "캬오의 공부방",
-        "opinions": 750,
+        "opinions": 749,
         "w": {
           "63": {
             "hits": 308,
-            "total": 748,
+            "total": 747,
             "rate": 41.2
           },
           "252": {
-            "hits": 155,
-            "total": 475,
-            "rate": 32.6
+            "hits": 154,
+            "total": 474,
+            "rate": 32.5
           }
         }
       },
@@ -2066,33 +2066,33 @@
       },
       {
         "person": "너쟁이",
-        "opinions": 238,
+        "opinions": 235,
         "w": {
           "63": {
             "hits": 90,
-            "total": 237,
-            "rate": 38
+            "total": 234,
+            "rate": 38.5
           },
           "252": {
             "hits": 35,
-            "total": 128,
-            "rate": 27.3
+            "total": 125,
+            "rate": 28
           }
         }
       },
       {
         "person": "씹배",
-        "opinions": 250,
+        "opinions": 249,
         "w": {
           "63": {
             "hits": 105,
-            "total": 250,
-            "rate": 42
+            "total": 249,
+            "rate": 42.2
           },
           "252": {
             "hits": 46,
-            "total": 176,
-            "rate": 26.1
+            "total": 175,
+            "rate": 26.3
           }
         }
       },
@@ -2101,9 +2101,9 @@
         "opinions": 321,
         "w": {
           "63": {
-            "hits": 126,
+            "hits": 125,
             "total": 318,
-            "rate": 39.6
+            "rate": 39.3
           },
           "252": {
             "hits": 45,
@@ -2208,19 +2208,9 @@
           }
         }
       }
-    ],
-    "refresh": {
-      "generatedAt": "2026-11-28T23:28:36.458Z",
-      "stocks": 1051,
-      "failures": []
-    }
+    ]
   },
   "mention_history": {
-    "2026-10-15": {
-      "stocks": [],
-      "sectors": [],
-      "opinions": []
-    },
     "2026-10-16": {
       "stocks": [],
       "sectors": [],
@@ -2350,12 +2340,37 @@
       "stocks": [],
       "sectors": [],
       "opinions": []
+    },
+    "2026-11-23": {
+      "stocks": [],
+      "sectors": [],
+      "opinions": []
+    },
+    "2026-11-24": {
+      "stocks": [],
+      "sectors": [],
+      "opinions": []
+    },
+    "2026-11-25": {
+      "stocks": [],
+      "sectors": [],
+      "opinions": []
+    },
+    "2026-11-26": {
+      "stocks": [],
+      "sectors": [],
+      "opinions": []
+    },
+    "2026-11-27": {
+      "stocks": [],
+      "sectors": [],
+      "opinions": []
     }
   },
   "peter_fear_greed": {
     "score": null,
     "label": "데이터 부족",
-    "asOf": "2026-11-28",
+    "asOf": "2026-11-29",
     "postCount": 0,
     "dayCount": 0,
     "evidence": [],
