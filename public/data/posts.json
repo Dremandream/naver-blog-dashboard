@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "daily_briefs": [
     {
       "headline": "반도체 강세론 압도적이나, SK하이닉스 20일 -10.7%·AI 토큰 수익성 논쟁이 강세 확신을 흔든다",
@@ -1762,16 +1762,16 @@
       "dataSource": "naver"
     },
     "nasdaq": {
-      "index": 24773.019,
-      "asOf": "20261203",
-      "d1": 0.3,
-      "d5": 5
+      "index": 24236.671,
+      "asOf": "20261204",
+      "d1": -2.2,
+      "d5": 0.4
     },
     "sp500": {
-      "index": 7405.98,
-      "asOf": "20261203",
-      "d1": 0.1,
-      "d5": 3.1
+      "index": 7321.06,
+      "asOf": "20261204",
+      "d1": -1.1,
+      "d5": 0.3
     }
   },
   "prices": {
@@ -1783,13 +1783,13 @@
       "d5": 17.3,
       "d20": -0.2,
       "investor": {
-        "asOf": "20261203",
-        "foreignToday": 1468553,
-        "institutionToday": 1366556,
-        "foreign5d": 13487182,
-        "institution5d": 661913,
-        "foreignRate": 46.06,
-        "volume": 14065306,
+        "asOf": "20261204",
+        "foreignToday": -1445033,
+        "institutionToday": 1871819,
+        "foreign5d": 9487207,
+        "institution5d": 2038316,
+        "foreignRate": 46.03,
+        "volume": 26062392,
         "forwardPer": null,
         "pbr": null,
         "source": "naver"
@@ -1803,13 +1803,13 @@
       "d5": 27,
       "d20": 5.8,
       "investor": {
-        "asOf": "20261203",
-        "foreignToday": -57738,
-        "institutionToday": -48285,
-        "foreign5d": 1902756,
-        "institution5d": -2026517,
-        "foreignRate": 49.59,
-        "volume": 3551085,
+        "asOf": "20261204",
+        "foreignToday": -620930,
+        "institutionToday": 57172,
+        "foreign5d": 913961,
+        "institution5d": -1728374,
+        "foreignRate": 49.5,
+        "volume": 5699709,
         "forwardPer": null,
         "pbr": null,
         "source": "naver"
@@ -1817,8 +1817,8 @@
     }
   },
   "verdicts": {
-    "date": "2026-12-04",
-    "generatedAt": "2026-12-04T11:19:53.148Z",
+    "date": "2026-12-05",
+    "generatedAt": "2026-12-04T16:18:33.547Z",
     "items": [],
     "critic": {
       "pass": true,
@@ -1827,6 +1827,10 @@
     }
   },
   "verdict_history": [
+    {
+      "date": "2026-12-05",
+      "buy_pct": 0
+    },
     {
       "date": "2026-12-04",
       "buy_pct": 0
@@ -1841,10 +1845,6 @@
     },
     {
       "date": "2026-12-01",
-      "buy_pct": 0
-    },
-    {
-      "date": "2026-11-30",
       "buy_pct": 0
     }
   ],
@@ -2211,11 +2211,6 @@
     ]
   },
   "mention_history": {
-    "2026-10-21": {
-      "stocks": [],
-      "sectors": [],
-      "opinions": []
-    },
     "2026-10-22": {
       "stocks": [],
       "sectors": [],
@@ -2355,7 +2350,7 @@
   "peter_fear_greed": {
     "score": null,
     "label": "데이터 부족",
-    "asOf": "2026-12-04",
+    "asOf": "2026-12-05",
     "postCount": 0,
     "dayCount": 0,
     "evidence": [],
