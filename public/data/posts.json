@@ -1849,7 +1849,7 @@
     }
   ],
   "source_scores": {
-    "asOf": "2026-11-27",
+    "asOf": "2026-12-04",
     "schemaVersion": 1,
     "methodology": "next-trading-day-market-relative-independent-episodes",
     "episodeGapDays": 7,
@@ -1865,29 +1865,13 @@
       }
     ],
     "coverage": {
-      "historyStart": "2024-09-29",
-      "historyEnd": "2026-11-27",
+      "historyStart": "2024-09-26",
+      "historyEnd": "2026-12-04",
       "eligibleMentions": 6489,
       "independentEpisodes": 5264,
       "repeatedMentionsExcluded": 1225
     },
     "sources": [
-      {
-        "person": "ITK 미주투",
-        "opinions": 183,
-        "w": {
-          "63": {
-            "hits": 75,
-            "total": 160,
-            "rate": 46.9
-          },
-          "252": {
-            "hits": 49,
-            "total": 83,
-            "rate": 59
-          }
-        }
-      },
       {
         "person": "에테르",
         "opinions": 640,
@@ -1898,9 +1882,25 @@
             "rate": 53.6
           },
           "252": {
-            "hits": 198,
-            "total": 344,
-            "rate": 57.6
+            "hits": 203,
+            "total": 351,
+            "rate": 57.8
+          }
+        }
+      },
+      {
+        "person": "ITK 미주투",
+        "opinions": 183,
+        "w": {
+          "63": {
+            "hits": 75,
+            "total": 160,
+            "rate": 46.9
+          },
+          "252": {
+            "hits": 50,
+            "total": 89,
+            "rate": 56.2
           }
         }
       },
@@ -1914,9 +1914,9 @@
             "rate": 56.3
           },
           "252": {
-            "hits": 127,
-            "total": 228,
-            "rate": 55.7
+            "hits": 128,
+            "total": 229,
+            "rate": 55.9
           }
         }
       },
@@ -1947,8 +1947,8 @@
           },
           "252": {
             "hits": 30,
-            "total": 59,
-            "rate": 50.8
+            "total": 60,
+            "rate": 50
           }
         }
       },
@@ -1962,9 +1962,25 @@
             "rate": 51
           },
           "252": {
-            "hits": 123,
-            "total": 261,
-            "rate": 47.1
+            "hits": 125,
+            "total": 266,
+            "rate": 47
+          }
+        }
+      },
+      {
+        "person": "IT는 SK",
+        "opinions": 413,
+        "w": {
+          "63": {
+            "hits": 196,
+            "total": 413,
+            "rate": 47.5
+          },
+          "252": {
+            "hits": 100,
+            "total": 248,
+            "rate": 40.3
           }
         }
       },
@@ -1985,22 +2001,6 @@
         }
       },
       {
-        "person": "IT는 SK",
-        "opinions": 413,
-        "w": {
-          "63": {
-            "hits": 196,
-            "total": 413,
-            "rate": 47.5
-          },
-          "252": {
-            "hits": 95,
-            "total": 242,
-            "rate": 39.3
-          }
-        }
-      },
-      {
         "person": "펭미업",
         "opinions": 367,
         "w": {
@@ -2010,9 +2010,9 @@
             "rate": 42.6
           },
           "252": {
-            "hits": 76,
-            "total": 204,
-            "rate": 37.3
+            "hits": 77,
+            "total": 207,
+            "rate": 37.2
           }
         }
       },
@@ -2033,22 +2033,6 @@
         }
       },
       {
-        "person": "캬오의 공부방",
-        "opinions": 749,
-        "w": {
-          "63": {
-            "hits": 308,
-            "total": 747,
-            "rate": 41.2
-          },
-          "252": {
-            "hits": 154,
-            "total": 474,
-            "rate": 32.5
-          }
-        }
-      },
-      {
         "person": "우용용",
         "opinions": 355,
         "w": {
@@ -2058,9 +2042,25 @@
             "rate": 50.4
           },
           "252": {
-            "hits": 52,
-            "total": 161,
-            "rate": 32.3
+            "hits": 53,
+            "total": 163,
+            "rate": 32.5
+          }
+        }
+      },
+      {
+        "person": "캬오의 공부방",
+        "opinions": 749,
+        "w": {
+          "63": {
+            "hits": 308,
+            "total": 747,
+            "rate": 41.2
+          },
+          "252": {
+            "hits": 155,
+            "total": 484,
+            "rate": 32
           }
         }
       },
@@ -2074,9 +2074,9 @@
             "rate": 38.5
           },
           "252": {
-            "hits": 35,
-            "total": 125,
-            "rate": 28
+            "hits": 36,
+            "total": 127,
+            "rate": 28.3
           }
         }
       },
@@ -2107,8 +2107,8 @@
           },
           "252": {
             "hits": 45,
-            "total": 175,
-            "rate": 25.7
+            "total": 177,
+            "rate": 25.4
           }
         }
       },
@@ -2208,7 +2208,12 @@
           }
         }
       }
-    ]
+    ],
+    "refresh": {
+      "generatedAt": "2026-12-05T23:56:42.728Z",
+      "stocks": 1050,
+      "failures": []
+    }
   },
   "mention_history": {
     "2026-10-22": {
