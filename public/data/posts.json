@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "daily_briefs": [
     {
       "headline": "반도체 강세론 압도적이나, SK하이닉스 20일 -10.7%·AI 토큰 수익성 논쟁이 강세 확신을 흔든다",
@@ -1744,20 +1744,20 @@
   ],
   "market": {
     "kospi": {
-      "index": 5241.55,
-      "asOf": "20261204",
-      "d1": -5,
-      "d5": 6.6,
-      "d20": 3.6,
+      "index": 5273.8,
+      "asOf": "20261207",
+      "d1": 0.6,
+      "d5": 1,
+      "d20": 5.1,
       "flows": null,
       "dataSource": "naver"
     },
     "kosdaq": {
-      "index": 711.39,
-      "asOf": "20261204",
-      "d1": -5.9,
-      "d5": 0.3,
-      "d20": 10.4,
+      "index": 710.47,
+      "asOf": "20261207",
+      "d1": -0.1,
+      "d5": -3.5,
+      "d20": 11.2,
       "flows": null,
       "dataSource": "naver"
     },
@@ -1788,8 +1788,8 @@
         "institutionToday": 1871819,
         "foreign5d": 9487207,
         "institution5d": 2038316,
-        "foreignRate": 46.03,
-        "volume": 26062392,
+        "foreignRate": 46.02,
+        "volume": 26210588,
         "forwardPer": null,
         "pbr": null,
         "source": "naver"
@@ -1808,8 +1808,8 @@
         "institutionToday": 57172,
         "foreign5d": 913961,
         "institution5d": -1728374,
-        "foreignRate": 49.5,
-        "volume": 5699709,
+        "foreignRate": 49.51,
+        "volume": 5719607,
         "forwardPer": null,
         "pbr": null,
         "source": "naver"
@@ -1817,8 +1817,8 @@
     }
   },
   "verdicts": {
-    "date": "2026-12-06",
-    "generatedAt": "2026-12-06T03:34:55.438Z",
+    "date": "2026-12-07",
+    "generatedAt": "2026-12-07T03:50:53.117Z",
     "items": [],
     "critic": {
       "pass": true,
@@ -1827,6 +1827,10 @@
     }
   },
   "verdict_history": [
+    {
+      "date": "2026-12-07",
+      "buy_pct": 0
+    },
     {
       "date": "2026-12-06",
       "buy_pct": 0
@@ -1841,10 +1845,6 @@
     },
     {
       "date": "2026-12-03",
-      "buy_pct": 0
-    },
-    {
-      "date": "2026-12-02",
       "buy_pct": 0
     }
   ],
@@ -2211,11 +2211,6 @@
     ]
   },
   "mention_history": {
-    "2026-10-23": {
-      "stocks": [],
-      "sectors": [],
-      "opinions": []
-    },
     "2026-10-26": {
       "stocks": [],
       "sectors": [],
@@ -2370,7 +2365,7 @@
   "peter_fear_greed": {
     "score": null,
     "label": "데이터 부족",
-    "asOf": "2026-12-06",
+    "asOf": "2026-12-07",
     "postCount": 0,
     "dayCount": 0,
     "evidence": [],
