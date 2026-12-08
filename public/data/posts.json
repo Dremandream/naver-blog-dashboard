@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "daily_briefs": [
     {
       "headline": "반도체 강세론 압도적이나, SK하이닉스 20일 -10.7%·AI 토큰 수익성 논쟁이 강세 확신을 흔든다",
@@ -1762,16 +1762,16 @@
       "dataSource": "naver"
     },
     "nasdaq": {
-      "index": 23826.036,
-      "asOf": "20261207",
-      "d1": -1.5,
-      "d5": -2.7
+      "index": 23994.88,
+      "asOf": "20261208",
+      "d1": 0.7,
+      "d5": -3.2
     },
     "sp500": {
-      "index": 7222.54,
-      "asOf": "20261207",
-      "d1": -1,
-      "d5": -1.7
+      "index": 7252.5,
+      "asOf": "20261208",
+      "d1": 0.4,
+      "d5": -2
     }
   },
   "prices": {
@@ -1783,13 +1783,13 @@
       "d5": 5.4,
       "d20": 0.1,
       "investor": {
-        "asOf": "20261207",
-        "foreignToday": -709841,
-        "institutionToday": -219065,
-        "foreign5d": 3637142,
-        "institution5d": 2886481,
-        "foreignRate": 46,
-        "volume": 15903784,
+        "asOf": "20261208",
+        "foreignToday": -1102295,
+        "institutionToday": -56744,
+        "foreign5d": -533386,
+        "institution5d": 3035745,
+        "foreignRate": 45.98,
+        "volume": 11471097,
         "forwardPer": null,
         "pbr": null,
         "source": "naver"
@@ -1803,13 +1803,13 @@
       "d5": 12.9,
       "d20": 10.7,
       "investor": {
-        "asOf": "20261207",
-        "foreignToday": -280069,
-        "institutionToday": -379567,
-        "foreign5d": -560605,
-        "institution5d": -1370664,
-        "foreignRate": 49.49,
-        "volume": 3073966,
+        "asOf": "20261208",
+        "foreignToday": -417747,
+        "institutionToday": -76265,
+        "foreign5d": -1094086,
+        "institution5d": -987292,
+        "foreignRate": 49.43,
+        "volume": 3213189,
         "forwardPer": null,
         "pbr": null,
         "source": "naver"
@@ -1817,8 +1817,8 @@
     }
   },
   "verdicts": {
-    "date": "2026-12-08",
-    "generatedAt": "2026-12-08T07:55:55.745Z",
+    "date": "2026-12-09",
+    "generatedAt": "2026-12-08T19:41:50.102Z",
     "items": [],
     "critic": {
       "pass": true,
@@ -1827,6 +1827,10 @@
     }
   },
   "verdict_history": [
+    {
+      "date": "2026-12-09",
+      "buy_pct": 0
+    },
     {
       "date": "2026-12-08",
       "buy_pct": 0
@@ -1841,10 +1845,6 @@
     },
     {
       "date": "2026-12-05",
-      "buy_pct": 0
-    },
-    {
-      "date": "2026-12-04",
       "buy_pct": 0
     }
   ],
@@ -2365,7 +2365,7 @@
   "peter_fear_greed": {
     "score": null,
     "label": "데이터 부족",
-    "asOf": "2026-12-08",
+    "asOf": "2026-12-09",
     "postCount": 0,
     "dayCount": 0,
     "evidence": [],
