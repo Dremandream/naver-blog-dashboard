@@ -1744,20 +1744,20 @@
   ],
   "market": {
     "kospi": {
-      "index": 5260.88,
-      "asOf": "20261209",
-      "d1": -1.3,
-      "d5": -1.6,
-      "d20": -2.1,
+      "index": 5351.09,
+      "asOf": "20261210",
+      "d1": 1.7,
+      "d5": -3,
+      "d20": 0.2,
       "flows": null,
       "dataSource": "naver"
     },
     "kosdaq": {
-      "index": 724.63,
-      "asOf": "20261209",
-      "d1": -0.7,
-      "d5": -1,
-      "d20": 2.8,
+      "index": 733.78,
+      "asOf": "20261210",
+      "d1": 1.3,
+      "d5": -3,
+      "d20": 5.3,
       "flows": null,
       "dataSource": "naver"
     },
@@ -1788,8 +1788,8 @@
         "institutionToday": -1732537,
         "foreign5d": -2476363,
         "institution5d": 1230029,
-        "foreignRate": 45.98,
-        "volume": 11518412,
+        "foreignRate": 45.97,
+        "volume": 11748076,
         "forwardPer": null,
         "pbr": null,
         "source": "naver"
@@ -1808,8 +1808,8 @@
         "institutionToday": -234521,
         "foreign5d": -1903762,
         "institution5d": -681466,
-        "foreignRate": 49.35,
-        "volume": 2117733,
+        "foreignRate": 49.34,
+        "volume": 2189951,
         "forwardPer": null,
         "pbr": null,
         "source": "naver"
@@ -1818,7 +1818,7 @@
   },
   "verdicts": {
     "date": "2026-12-10",
-    "generatedAt": "2026-12-09T22:41:46.311Z",
+    "generatedAt": "2026-12-10T10:53:40.818Z",
     "items": [],
     "critic": {
       "pass": true,
