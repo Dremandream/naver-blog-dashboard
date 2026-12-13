@@ -1849,7 +1849,7 @@
     }
   ],
   "source_scores": {
-    "asOf": "2026-12-04",
+    "asOf": "2026-12-11",
     "schemaVersion": 1,
     "methodology": "next-trading-day-market-relative-independent-episodes",
     "episodeGapDays": 7,
@@ -1866,7 +1866,7 @@
     ],
     "coverage": {
       "historyStart": "2024-10-04",
-      "historyEnd": "2026-12-04",
+      "historyEnd": "2026-12-11",
       "eligibleMentions": 6464,
       "independentEpisodes": 5245,
       "repeatedMentionsExcluded": 1219
@@ -1882,9 +1882,9 @@
             "rate": 53.6
           },
           "252": {
-            "hits": 202,
-            "total": 349,
-            "rate": 57.9
+            "hits": 208,
+            "total": 357,
+            "rate": 58.3
           }
         }
       },
@@ -1898,9 +1898,9 @@
             "rate": 46.9
           },
           "252": {
-            "hits": 50,
-            "total": 89,
-            "rate": 56.2
+            "hits": 51,
+            "total": 91,
+            "rate": 56
           }
         }
       },
@@ -1915,8 +1915,8 @@
           },
           "252": {
             "hits": 125,
-            "total": 224,
-            "rate": 55.8
+            "total": 226,
+            "rate": 55.3
           }
         }
       },
@@ -1946,9 +1946,9 @@
             "rate": 47.4
           },
           "252": {
-            "hits": 29,
-            "total": 59,
-            "rate": 49.2
+            "hits": 31,
+            "total": 66,
+            "rate": 47
           }
         }
       },
@@ -1962,9 +1962,9 @@
             "rate": 50.8
           },
           "252": {
-            "hits": 123,
-            "total": 264,
-            "rate": 46.6
+            "hits": 124,
+            "total": 267,
+            "rate": 46.4
           }
         }
       },
@@ -1978,9 +1978,9 @@
             "rate": 47.6
           },
           "252": {
-            "hits": 100,
-            "total": 247,
-            "rate": 40.5
+            "hits": 101,
+            "total": 248,
+            "rate": 40.7
           }
         }
       },
@@ -2010,9 +2010,9 @@
             "rate": 42.6
           },
           "252": {
-            "hits": 77,
-            "total": 207,
-            "rate": 37.2
+            "hits": 78,
+            "total": 209,
+            "rate": 37.3
           }
         }
       },
@@ -2033,22 +2033,6 @@
         }
       },
       {
-        "person": "우용용",
-        "opinions": 355,
-        "w": {
-          "63": {
-            "hits": 177,
-            "total": 351,
-            "rate": 50.4
-          },
-          "252": {
-            "hits": 53,
-            "total": 163,
-            "rate": 32.5
-          }
-        }
-      },
-      {
         "person": "캬오의 공부방",
         "opinions": 748,
         "w": {
@@ -2058,9 +2042,25 @@
             "rate": 41.3
           },
           "252": {
-            "hits": 155,
-            "total": 483,
-            "rate": 32.1
+            "hits": 163,
+            "total": 495,
+            "rate": 32.9
+          }
+        }
+      },
+      {
+        "person": "우용용",
+        "opinions": 355,
+        "w": {
+          "63": {
+            "hits": 177,
+            "total": 351,
+            "rate": 50.4
+          },
+          "252": {
+            "hits": 55,
+            "total": 168,
+            "rate": 32.7
           }
         }
       },
@@ -2074,9 +2074,9 @@
             "rate": 38.5
           },
           "252": {
-            "hits": 36,
-            "total": 127,
-            "rate": 28.3
+            "hits": 42,
+            "total": 137,
+            "rate": 30.7
           }
         }
       },
@@ -2090,9 +2090,9 @@
             "rate": 41.9
           },
           "252": {
-            "hits": 45,
-            "total": 174,
-            "rate": 25.9
+            "hits": 47,
+            "total": 177,
+            "rate": 26.6
           }
         }
       },
@@ -2106,9 +2106,9 @@
             "rate": 39
           },
           "252": {
-            "hits": 44,
-            "total": 174,
-            "rate": 25.3
+            "hits": 46,
+            "total": 177,
+            "rate": 26
           }
         }
       },
@@ -2208,7 +2208,12 @@
           }
         }
       }
-    ]
+    ],
+    "refresh": {
+      "generatedAt": "2026-12-13T07:25:32.809Z",
+      "stocks": 1047,
+      "failures": []
+    }
   },
   "mention_history": {
     "2026-10-29": {
