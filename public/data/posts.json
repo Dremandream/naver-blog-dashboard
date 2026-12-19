@@ -1849,7 +1849,7 @@
     }
   ],
   "source_scores": {
-    "asOf": "2026-12-11",
+    "asOf": "2026-12-18",
     "schemaVersion": 1,
     "methodology": "next-trading-day-market-relative-independent-episodes",
     "episodeGapDays": 7,
@@ -1865,26 +1865,26 @@
       }
     ],
     "coverage": {
-      "historyStart": "2024-10-09",
-      "historyEnd": "2026-12-11",
-      "eligibleMentions": 6441,
-      "independentEpisodes": 5228,
-      "repeatedMentionsExcluded": 1213
+      "historyStart": "2024-10-10",
+      "historyEnd": "2026-12-18",
+      "eligibleMentions": 6436,
+      "independentEpisodes": 5226,
+      "repeatedMentionsExcluded": 1210
     },
     "sources": [
       {
         "person": "에테르",
-        "opinions": 637,
+        "opinions": 635,
         "w": {
           "63": {
-            "hits": 331,
-            "total": 616,
-            "rate": 53.7
+            "hits": 329,
+            "total": 614,
+            "rate": 53.6
           },
           "252": {
-            "hits": 208,
-            "total": 356,
-            "rate": 58.4
+            "hits": 213,
+            "total": 362,
+            "rate": 58.8
           }
         }
       },
@@ -1898,9 +1898,9 @@
             "rate": 56
           },
           "252": {
-            "hits": 124,
-            "total": 222,
-            "rate": 55.9
+            "hits": 126,
+            "total": 228,
+            "rate": 55.3
           }
         }
       },
@@ -1914,9 +1914,9 @@
             "rate": 46.5
           },
           "252": {
-            "hits": 50,
-            "total": 90,
-            "rate": 55.6
+            "hits": 54,
+            "total": 98,
+            "rate": 55.1
           }
         }
       },
@@ -1946,9 +1946,25 @@
             "rate": 48.4
           },
           "252": {
-            "hits": 31,
-            "total": 64,
-            "rate": 48.4
+            "hits": 32,
+            "total": 65,
+            "rate": 49.2
+          }
+        }
+      },
+      {
+        "person": "금싸",
+        "opinions": 68,
+        "w": {
+          "63": {
+            "hits": 37,
+            "total": 68,
+            "rate": 54.4
+          },
+          "252": {
+            "hits": 10,
+            "total": 21,
+            "rate": 47.6
           }
         }
       },
@@ -1962,9 +1978,9 @@
             "rate": 50.8
           },
           "252": {
-            "hits": 124,
-            "total": 267,
-            "rate": 46.4
+            "hits": 126,
+            "total": 276,
+            "rate": 45.7
           }
         }
       },
@@ -1978,9 +1994,9 @@
             "rate": 47.4
           },
           "252": {
-            "hits": 99,
-            "total": 245,
-            "rate": 40.4
+            "hits": 100,
+            "total": 246,
+            "rate": 40.7
           }
         }
       },
@@ -2033,22 +2049,6 @@
         }
       },
       {
-        "person": "캬오의 공부방",
-        "opinions": 748,
-        "w": {
-          "63": {
-            "hits": 308,
-            "total": 746,
-            "rate": 41.3
-          },
-          "252": {
-            "hits": 163,
-            "total": 495,
-            "rate": 32.9
-          }
-        }
-      },
-      {
         "person": "우용용",
         "opinions": 355,
         "w": {
@@ -2058,9 +2058,25 @@
             "rate": 50.4
           },
           "252": {
-            "hits": 55,
-            "total": 168,
-            "rate": 32.7
+            "hits": 57,
+            "total": 172,
+            "rate": 33.1
+          }
+        }
+      },
+      {
+        "person": "캬오의 공부방",
+        "opinions": 748,
+        "w": {
+          "63": {
+            "hits": 308,
+            "total": 746,
+            "rate": 41.3
+          },
+          "252": {
+            "hits": 165,
+            "total": 500,
+            "rate": 33
           }
         }
       },
@@ -2074,9 +2090,9 @@
             "rate": 38.3
           },
           "252": {
-            "hits": 40,
-            "total": 133,
-            "rate": 30.1
+            "hits": 41,
+            "total": 139,
+            "rate": 29.5
           }
         }
       },
@@ -2090,8 +2106,8 @@
             "rate": 42.1
           },
           "252": {
-            "hits": 47,
-            "total": 176,
+            "hits": 48,
+            "total": 180,
             "rate": 26.7
           }
         }
@@ -2106,8 +2122,8 @@
             "rate": 39
           },
           "252": {
-            "hits": 46,
-            "total": 177,
+            "hits": 47,
+            "total": 181,
             "rate": 26
           }
         }
@@ -2122,25 +2138,9 @@
             "rate": 49.2
           },
           "252": {
-            "hits": 17,
-            "total": 77,
-            "rate": 22.1
-          }
-        }
-      },
-      {
-        "person": "금싸",
-        "opinions": 68,
-        "w": {
-          "63": {
-            "hits": 37,
-            "total": 68,
-            "rate": 54.4
-          },
-          "252": {
-            "hits": 5,
-            "total": 12,
-            "rate": null
+            "hits": 18,
+            "total": 79,
+            "rate": 22.8
           }
         }
       },
@@ -2208,7 +2208,12 @@
           }
         }
       }
-    ]
+    ],
+    "refresh": {
+      "generatedAt": "2026-12-19T20:58:47.635Z",
+      "stocks": 1045,
+      "failures": []
+    }
   },
   "mention_history": {
     "2026-11-05": {
