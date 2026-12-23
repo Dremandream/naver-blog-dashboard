@@ -1744,34 +1744,34 @@
   ],
   "market": {
     "kospi": {
-      "index": 5173.41,
-      "asOf": "20261222",
-      "d1": -2.2,
+      "index": 5204.74,
+      "asOf": "20261223",
+      "d1": 0.6,
       "d5": 3.3,
-      "d20": 3.3,
+      "d20": 10.8,
       "flows": null,
       "dataSource": "naver"
     },
     "kosdaq": {
-      "index": 744.27,
-      "asOf": "20261222",
-      "d1": -2,
-      "d5": 0.5,
-      "d20": 11.8,
+      "index": 735.14,
+      "asOf": "20261223",
+      "d1": -1.2,
+      "d5": 0.4,
+      "d20": 13,
       "flows": null,
       "dataSource": "naver"
     },
     "nasdaq": {
-      "index": 24665.346,
+      "index": 24745.98,
       "asOf": "20261222",
-      "d1": -1.4,
-      "d5": 6.7
+      "d1": -1.1,
+      "d5": 7.1
     },
     "sp500": {
-      "index": 7291.55,
+      "index": 7318.07,
       "asOf": "20261222",
-      "d1": -0.8,
-      "d5": 5.8
+      "d1": -0.4,
+      "d5": 6.2
     }
   },
   "prices": {
@@ -1788,7 +1788,7 @@
         "institutionToday": 277367,
         "foreign5d": -8059191,
         "institution5d": 5626453,
-        "foreignRate": 45.55,
+        "foreignRate": 45.53,
         "volume": 14124846,
         "forwardPer": null,
         "pbr": null,
@@ -1809,7 +1809,7 @@
         "foreign5d": -554735,
         "institution5d": 403167,
         "foreignRate": 49.02,
-        "volume": 1761304,
+        "volume": 1764513,
         "forwardPer": null,
         "pbr": null,
         "source": "naver"
@@ -1818,7 +1818,7 @@
   },
   "verdicts": {
     "date": "2026-12-23",
-    "generatedAt": "2026-12-22T15:14:40.292Z",
+    "generatedAt": "2026-12-23T02:58:50.620Z",
     "items": [],
     "critic": {
       "pass": true,
