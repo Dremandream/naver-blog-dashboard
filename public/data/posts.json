@@ -1849,7 +1849,7 @@
     }
   ],
   "source_scores": {
-    "asOf": "2026-12-18",
+    "asOf": "2026-12-25",
     "schemaVersion": 1,
     "methodology": "next-trading-day-market-relative-independent-episodes",
     "episodeGapDays": 7,
@@ -1865,42 +1865,42 @@
       }
     ],
     "coverage": {
-      "historyStart": "2024-10-14",
-      "historyEnd": "2026-12-18",
-      "eligibleMentions": 6414,
-      "independentEpisodes": 5211,
-      "repeatedMentionsExcluded": 1203
+      "historyStart": "2024-10-17",
+      "historyEnd": "2026-12-25",
+      "eligibleMentions": 6393,
+      "independentEpisodes": 5194,
+      "repeatedMentionsExcluded": 1199
     },
     "sources": [
       {
         "person": "에테르",
-        "opinions": 631,
+        "opinions": 623,
         "w": {
           "63": {
-            "hits": 327,
-            "total": 610,
-            "rate": 53.6
+            "hits": 323,
+            "total": 602,
+            "rate": 53.7
           },
           "252": {
-            "hits": 211,
-            "total": 358,
-            "rate": 58.9
+            "hits": 214,
+            "total": 360,
+            "rate": 59.4
           }
         }
       },
       {
         "person": "피카츄 아저씨",
-        "opinions": 363,
+        "opinions": 361,
         "w": {
           "63": {
-            "hits": 200,
-            "total": 358,
-            "rate": 55.9
+            "hits": 198,
+            "total": 356,
+            "rate": 55.6
           },
           "252": {
             "hits": 125,
-            "total": 227,
-            "rate": 55.1
+            "total": 229,
+            "rate": 54.6
           }
         }
       },
@@ -1946,9 +1946,25 @@
             "rate": 48.4
           },
           "252": {
-            "hits": 32,
-            "total": 65,
-            "rate": 49.2
+            "hits": 33,
+            "total": 66,
+            "rate": 50
+          }
+        }
+      },
+      {
+        "person": "너는 무한하지 않느냐",
+        "opinions": 468,
+        "w": {
+          "63": {
+            "hits": 234,
+            "total": 463,
+            "rate": 50.5
+          },
+          "252": {
+            "hits": 124,
+            "total": 279,
+            "rate": 44.4
           }
         }
       },
@@ -1963,40 +1979,24 @@
           },
           "252": {
             "hits": 10,
-            "total": 21,
-            "rate": 47.6
-          }
-        }
-      },
-      {
-        "person": "너는 무한하지 않느냐",
-        "opinions": 470,
-        "w": {
-          "63": {
-            "hits": 236,
-            "total": 465,
-            "rate": 50.8
-          },
-          "252": {
-            "hits": 126,
-            "total": 276,
-            "rate": 45.7
+            "total": 24,
+            "rate": 41.7
           }
         }
       },
       {
         "person": "IT는 SK",
-        "opinions": 407,
+        "opinions": 406,
         "w": {
           "63": {
-            "hits": 194,
-            "total": 407,
-            "rate": 47.7
+            "hits": 193,
+            "total": 406,
+            "rate": 47.5
           },
           "252": {
-            "hits": 100,
-            "total": 244,
-            "rate": 41
+            "hits": 102,
+            "total": 246,
+            "rate": 41.5
           }
         }
       },
@@ -2026,9 +2026,9 @@
             "rate": 42.6
           },
           "252": {
-            "hits": 78,
-            "total": 209,
-            "rate": 37.3
+            "hits": 80,
+            "total": 211,
+            "rate": 37.9
           }
         }
       },
@@ -2058,9 +2058,9 @@
             "rate": 50.4
           },
           "252": {
-            "hits": 57,
-            "total": 172,
-            "rate": 33.1
+            "hits": 60,
+            "total": 178,
+            "rate": 33.7
           }
         }
       },
@@ -2074,25 +2074,25 @@
             "rate": 41.3
           },
           "252": {
-            "hits": 165,
-            "total": 498,
-            "rate": 33.1
+            "hits": 168,
+            "total": 506,
+            "rate": 33.2
           }
         }
       },
       {
         "person": "너쟁이",
-        "opinions": 231,
+        "opinions": 228,
         "w": {
           "63": {
-            "hits": 88,
-            "total": 230,
+            "hits": 87,
+            "total": 227,
             "rate": 38.3
           },
           "252": {
             "hits": 41,
-            "total": 139,
-            "rate": 29.5
+            "total": 136,
+            "rate": 30.1
           }
         }
       },
@@ -2114,17 +2114,17 @@
       },
       {
         "person": "콤디티",
-        "opinions": 316,
+        "opinions": 315,
         "w": {
           "63": {
-            "hits": 122,
-            "total": 313,
-            "rate": 39
+            "hits": 121,
+            "total": 312,
+            "rate": 38.8
           },
           "252": {
             "hits": 46,
-            "total": 179,
-            "rate": 25.7
+            "total": 183,
+            "rate": 25.1
           }
         }
       },
@@ -2138,9 +2138,9 @@
             "rate": 49.2
           },
           "252": {
-            "hits": 18,
-            "total": 79,
-            "rate": 22.8
+            "hits": 22,
+            "total": 89,
+            "rate": 24.7
           }
         }
       },
@@ -2208,7 +2208,12 @@
           }
         }
       }
-    ]
+    ],
+    "refresh": {
+      "generatedAt": "2026-12-26T21:29:28.025Z",
+      "stocks": 1044,
+      "failures": []
+    }
   },
   "mention_history": {
     "2026-11-12": {
